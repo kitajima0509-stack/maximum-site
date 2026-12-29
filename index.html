@@ -10,6 +10,7 @@
         .text-gold { color: #C5A059; }
         .bg-navy { background-color: #0B1C3A; }
         .text-navy { color: #0B1C3A; }
+        html { scroll-behavior: smooth; }
         .bg-gold { background-color: #C5A059; }
         .border-gold { border-color: #C5A059; }
     </style>
@@ -27,10 +28,45 @@
         </div>
     </header>
 
+    <!-- 目次 -->
+    <nav class="bg-white border-b border-gray-200 shadow-sm" aria-label="目次">
+        <div class="max-w-5xl mx-auto px-6 py-3 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium text-navy">
+            <a class="hover:underline" href="#hayawakari">早わかり</a>
+            <a class="hover:underline" href="#service">事業内容</a>
+            <a class="hover:underline" href="#hikaku">二つの取り組みの比較</a>
+            <a class="hover:underline" href="#faq">よくあるご質問</a>
+            <a class="hover:underline" href="#news">お知らせ</a>
+            <a class="hover:underline" href="#company">会社概要</a>
+            <a class="hover:underline" href="#contact">お問い合わせ</a>
+        </div>
+    </nav>
+
     <main class="max-w-5xl mx-auto px-6 py-12 space-y-16">
 
+        <!-- 早わかり -->
+        <section id="hayawakari">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-navy mb-2">3分でわかる株式会社maximum</h2>
+                <p class="text-sm text-gold uppercase tracking-widest">At a glance</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
+                    <h3 class="font-bold text-lg mb-3 text-navy">何をする会社か</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">兵庫県揖保郡太子町に本店を置く、研究開発型の企業です。ブロックチェーン技術を活用した「Car Life &times; Move to Earn」事業の研究開発に取り組んでいます。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
+                    <h3 class="font-bold text-lg mb-3 text-navy">何に取り組んでいるのか</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">一つは、1980年から2000年代初頭の国産スポーツカーを対象にした、所有権のNFT化と分散型所有サービスです。もう一つは、GPSに連動して特定の場所へ移動することで入手できるクーポンNFTです。</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
+                    <h3 class="font-bold text-lg mb-3 text-navy">何のための会社か</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">新しいテクノロジーやコンテンツをブロックチェーン技術を利用して結び付け、世界が初めて経験する価値を提供するために設立された会社です。</p>
+                </div>
+            </div>
+        </section>
+
         <!-- 創業理念 -->
-        <section>
+        <section id="concept">
             <div class="text-center mb-8">
                 <h2 class="text-2xl font-bold text-navy mb-2">創業理念</h2>
                 <p class="text-sm text-gold uppercase tracking-widest">Concept</p>
@@ -43,7 +79,7 @@
         </section>
 
         <!-- 事業内容 -->
-        <section>
+        <section id="service">
             <div class="text-center mb-8">
                 <h2 class="text-2xl font-bold text-navy mb-2">事業内容</h2>
                 <p class="text-sm text-gold uppercase tracking-widest">Service</p>
@@ -86,8 +122,156 @@
             </div>
         </section>
 
+        <!-- 二つの取り組みの比較 -->
+        <section id="hikaku">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-navy mb-2">二つの取り組みの比較</h2>
+                <p class="text-sm text-gold uppercase tracking-widest">Comparison</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-sm overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-navy text-white">
+                            <th class="py-3 px-4 font-semibold w-1/5"></th>
+                            <th class="py-3 px-4 font-semibold">国産スポーツカーの所有権のNFT化</th>
+                            <th class="py-3 px-4 font-semibold">場所に連動するクーポンNFT</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">対象</th>
+                            <td class="py-3 px-4">1980年から2000年代初頭の国産スポーツカー</td>
+                            <td class="py-3 px-4">サービスエリアや道の駅、飲食店など</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">仕組み</th>
+                            <td class="py-3 px-4">所有権をNFT化し、分散型所有サービスに取り組む</td>
+                            <td class="py-3 px-4">GPSに連動して、特定の場所へ移動することで入手できる</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">ねらい</th>
+                            <td class="py-3 px-4">原本性を担保しつつ流通性を向上させ、売上の向上や取引の安全性の向上を目指す</td>
+                            <td class="py-3 px-4">集客活動への寄与と、その場所の価値の向上を目指す</td>
+                        </tr>
+                        <tr>
+                            <th class="py-3 px-4 bg-gray-50 font-semibold text-gray-700">今の段階</th>
+                            <td class="py-3 px-4">研究開発に取り組んでいます</td>
+                            <td class="py-3 px-4">研究開発に取り組んでいます</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- よくあるご質問 -->
+        <section id="faq">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-navy mb-2">よくあるご質問</h2>
+                <p class="text-sm text-gold uppercase tracking-widest">FAQ</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-sm space-y-6">
+                <div>
+                    <h3 class="font-bold text-base mb-2 text-navy">事業の内容について</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">ブロックチェーン技術を活用した「Car Life &times; Move to Earn」事業の研究開発に取り組んでいます。あわせて、この事業に付随して、補助金・助成金・リスクファイナンスの取得を支援します。</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-base mb-2 text-navy">事業の段階について</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">研究開発に取り組んでいる段階です。</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-base mb-2 text-navy">NFTにする理由について</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">現物資産をNFT化することで、原本性を担保しつつ流通性を向上させ、取引の安全性の向上を目指すためです。</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-base mb-2 text-navy">クーポンNFTについて</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">GPSに連動して、特定の場所へ移動することで入手できるクーポンNFTです。サービスエリアや道の駅、飲食店などの集客活動に寄与することをねらいとして、開発に取り組んでいます。</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-base mb-2 text-navy">本店の所在地について</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">兵庫県揖保郡太子町です。</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-base mb-2 text-navy">設立の時期について</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">2024年9月13日に設立しました。</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-base mb-2 text-navy">ご相談の窓口について</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">ページの下の<a class="underline" href="#contact">お問い合わせフォーム</a>からお寄せください。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- お知らせ -->
+        <section id="news">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-navy mb-2">お知らせ</h2>
+                <p class="text-sm text-gold uppercase tracking-widest">News</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                <table class="w-full text-left border-collapse">
+                    <tbody>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700 w-1/3">2026年10月6日</th>
+                            <td class="py-4 px-6">兵庫県知事より、エンジェル税制の事前確認書の交付を受けました（優遇措置A・優遇措置B）。</td>
+                        </tr>
+                        <tr>
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">2024年9月13日</th>
+                            <td class="py-4 px-6">株式会社maximumを設立しました。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 経営に携わる者 -->
+        <section id="management">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-navy mb-2">経営に携わる者</h2>
+                <p class="text-sm text-gold uppercase tracking-widest">Management</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-sm">
+                <p class="font-bold text-lg text-navy mb-3">代表取締役　北島 誠士 <span class="text-sm font-normal text-gray-500">(中小企業診断士)</span></p>
+                <p class="text-gray-700 leading-loose text-justify mb-4">株式会社MKUコンサルティング 代表取締役。上場・非上場のグループ企業で代表や役員を務め、中小企業の事業再生と財務改善を支援してきました。</p>
+                <p class="text-sm">&#x25b6; <a class="underline" href="https://www.mku-consulting.com/profile/">北島誠士のプロフィール（MKUコンサルティングのサイト）</a></p>
+            </div>
+        </section>
+
+        <!-- 会社概要 -->
+        <section id="company">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-navy mb-2">会社概要</h2>
+                <p class="text-sm text-gold uppercase tracking-widest">Company Profile</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-sm overflow-hidden">
+                <table class="w-full text-left border-collapse">
+                    <tbody>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700 w-1/3">商号</th>
+                            <td class="py-4 px-6">株式会社maximum</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">法人番号</th>
+                            <td class="py-4 px-6">3140001135828</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">本店所在地</th>
+                            <td class="py-4 px-6">〒671-1511<br>兵庫県揖保郡太子町太田1688番地1</td>
+                        </tr>
+                        <tr class="border-b border-gray-100">
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">代表取締役</th>
+                            <td class="py-4 px-6">北島 誠士 <span class="text-sm text-gray-500">(中小企業診断士)</span></td>
+                        </tr>
+                        <tr>
+                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">設立</th>
+                            <td class="py-4 px-6">2024年9月13日</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
         <!-- エンジェル税制 -->
-        <section>
+        <section id="angel">
             <div class="text-center mb-8">
                 <h2 class="text-2xl font-bold text-navy mb-2">エンジェル税制の事前確認</h2>
                 <p class="text-sm text-gold uppercase tracking-widest">Angel Tax Incentive</p>
@@ -171,50 +355,16 @@
             <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
                 <h3 class="font-bold text-base mb-3 text-navy">ご留意いただきたいこと</h3>
                 <ul class="list-disc list-inside text-sm text-gray-600 space-y-2 leading-relaxed">
-                    <li>本ページは、株式の取得の勧誘を目的とするものではございません。</li>
-                    <li>事前確認は、行政が投資の利益を保証するものではございません。</li>
+                    <li>本ページは、当社と事業の内容をお知らせするためのものです。株式の取得の勧誘を目的とするものではございません。</li>
+                    <li>事前確認は、行政が投資の利益や税制の適用を保証するものではございません。</li>
                     <li>税制上の優遇を受けるには、払込みの日に、個人と企業の要件を満たしていること、および払込後の確認を受けることが必要です。払込みの日に要件を満たさない場合は、優遇を受けられないことがあります。</li>
                     <li>制度の内容は改正されることがあります。最新の内容は、経済産業省および兵庫県のご案内をご確認ください。</li>
                 </ul>
             </div>
         </section>
 
-        <!-- 会社概要 -->
-        <section>
-            <div class="text-center mb-8">
-                <h2 class="text-2xl font-bold text-navy mb-2">会社概要</h2>
-                <p class="text-sm text-gold uppercase tracking-widest">Company Profile</p>
-            </div>
-            <div class="bg-white rounded-lg shadow-sm overflow-hidden">
-                <table class="w-full text-left border-collapse">
-                    <tbody>
-                        <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700 w-1/3">商号</th>
-                            <td class="py-4 px-6">株式会社maximum</td>
-                        </tr>
-                        <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">法人番号</th>
-                            <td class="py-4 px-6">3140001135828</td>
-                        </tr>
-                        <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">本店所在地</th>
-                            <td class="py-4 px-6">〒671-1511<br>兵庫県揖保郡太子町太田1688番地1</td>
-                        </tr>
-                        <tr class="border-b border-gray-100">
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">代表取締役</th>
-                            <td class="py-4 px-6">北島 誠士 <span class="text-sm text-gray-500">(中小企業診断士)</span></td>
-                        </tr>
-                        <tr>
-                            <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700">設立</th>
-                            <td class="py-4 px-6">2024年9月13日</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
         <!-- お問い合わせ -->
-        <section class="text-center">
+        <section id="contact" class="text-center">
             <div class="mb-6">
                 <h2 class="text-2xl font-bold text-navy mb-2">お問い合わせ</h2>
                 <p class="text-sm text-gold uppercase tracking-widest">Contact</p>
