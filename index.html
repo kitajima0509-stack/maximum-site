@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>株式会社maximum | maximum Inc.</title>
     <meta name="description" content="株式会社maximum（兵庫県揖保郡太子町）。ブロックチェーン技術を活用した「Car Life × Move to Earn」事業の研究開発に取り組む研究開発型の企業。エンジェル税制の優遇措置A・優遇措置Bの事前確認書の交付を受けています。">
+    <link rel="canonical" href="https://maximum.mku-consulting.com/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B1C3A'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23C5A059'%3EM%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="株式会社maximum">
+    <meta property="og:description" content="株式会社maximum（兵庫県揖保郡太子町）。ブロックチェーン技術を活用した「Car Life × Move to Earn」事業の研究開発に取り組む研究開発型の企業。エンジェル税制の優遇措置A・優遇措置Bの事前確認書の交付を受けています。">
+    <meta property="og:url" content="https://maximum.mku-consulting.com/">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         .text-gold { color: #C5A059; }
@@ -13,6 +19,13 @@
         html { scroll-behavior: smooth; }
         .bg-gold { background-color: #C5A059; }
         .border-gold { border-color: #C5A059; }
+        @media (max-width: 639px) {
+            .stack thead { display: none; }
+            .stack, .stack tbody, .stack tr, .stack th, .stack td { display: block; width: 100%; }
+            .stack td[data-label] { display: flex; gap: 12px; }
+            .stack td[data-label]::before { content: attr(data-label); flex: 0 0 7em; font-weight: 600; color: #4b5563; }
+            .stack.news th { padding-bottom: 4px; }
+        }
     </style>
     <!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-VLNGC34TPB"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-VLNGC34TPB');</script>
 </head>
@@ -208,7 +221,7 @@
                 <p class="text-sm text-gold uppercase tracking-widest">News</p>
             </div>
             <div class="bg-white rounded-lg shadow-sm overflow-hidden">
-                <table class="w-full text-left border-collapse">
+                <table class="stack news w-full text-left border-collapse">
                     <tbody>
                         <tr class="border-b border-gray-100">
                             <th class="py-4 px-6 bg-gray-50 font-semibold text-gray-700 w-1/3 align-top">2026年12月31日</th>
@@ -293,7 +306,7 @@
                     当社は、兵庫県知事より、エンジェル税制の「優遇措置A」と「優遇措置B」の事前確認書（様式第3）の交付を受けています。事前確認制度は、資金調達の前に、スタートアップがエンジェル税制の対象かどうかについて、都道府県の確認を受けられる制度です。
                 </p>
                 <div class="overflow-x-auto">
-                    <table class="w-full text-left border-collapse text-sm">
+                    <table class="stack w-full text-left border-collapse text-sm">
                         <thead>
                             <tr class="bg-navy text-white">
                                 <th class="py-3 px-4 font-semibold">措置</th>
@@ -305,18 +318,18 @@
                         </thead>
                         <tbody>
                             <tr class="border-b border-gray-100">
-                                <td class="py-3 px-4 font-semibold">優遇措置A</td>
-                                <td class="py-3 px-4">新産第1373号</td>
-                                <td class="py-3 px-4">令和8年9月17日</td>
-                                <td class="py-3 px-4">令和8年10月6日</td>
-                                <td class="py-3 px-4">兵庫県知事</td>
+                                <td data-label="措置" class="py-3 px-4 font-semibold">優遇措置A</td>
+                                <td data-label="確認書番号" class="py-3 px-4">新産第1373号</td>
+                                <td data-label="確認申請日" class="py-3 px-4">2026年9月17日</td>
+                                <td data-label="交付日" class="py-3 px-4">2026年10月6日</td>
+                                <td data-label="交付者" class="py-3 px-4">兵庫県知事</td>
                             </tr>
                             <tr>
-                                <td class="py-3 px-4 font-semibold">優遇措置B</td>
-                                <td class="py-3 px-4">新産第1374号</td>
-                                <td class="py-3 px-4">令和8年9月17日</td>
-                                <td class="py-3 px-4">令和8年10月6日</td>
-                                <td class="py-3 px-4">兵庫県知事</td>
+                                <td data-label="措置" class="py-3 px-4 font-semibold">優遇措置B</td>
+                                <td data-label="確認書番号" class="py-3 px-4">新産第1374号</td>
+                                <td data-label="確認申請日" class="py-3 px-4">2026年9月17日</td>
+                                <td data-label="交付日" class="py-3 px-4">2026年10月6日</td>
+                                <td data-label="交付者" class="py-3 px-4">兵庫県知事</td>
                             </tr>
                         </tbody>
                     </table>
@@ -326,11 +339,11 @@
             <div class="grid md:grid-cols-2 gap-6 mb-8">
                 <div class="bg-white p-6 rounded-lg shadow-sm">
                     <h3 class="font-bold text-lg mb-3 text-navy">優遇措置A</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">株式を取得した年に、出資額から2,000円を引いた額を、その年の総所得金額から控除できる措置です。</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">株式を取得した年に、出資額から2,000円を引いた額を、その年の総所得金額から控除できる措置です。控除には上限があります。控除した分は、株式を売るときの取得価額から差し引かれます（課税の繰り延べ）。</p>
                 </div>
                 <div class="bg-white p-6 rounded-lg shadow-sm">
                     <h3 class="font-bold text-lg mb-3 text-navy">優遇措置B</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">株式を取得した年に、出資額を、その年の株式の譲渡益から控除できる措置です。</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">株式を取得した年に、出資額を、その年の株式の譲渡益から控除できる措置です。控除した分は、株式を売るときの取得価額から差し引かれます（課税の繰り延べ）。</p>
                 </div>
             </div>
 
@@ -360,8 +373,8 @@
             </div>
 
             <div class="bg-white p-4 rounded-lg shadow-sm mb-8">
-                <img src="kakuninsho_AB.jpg" alt="株式会社maximum エンジェル税制事前確認書 優遇措置A（新産第1373号）・優遇措置B（新産第1374号）（兵庫県知事）" class="w-full h-auto">
-                <p class="text-xs text-gray-500 mt-2 text-center">確認書（エンジェル税制事前確認書）　左：優遇措置A（新産第1373号）／右：優遇措置B（新産第1374号）</p>
+                <a href="kakuninsho_AB.jpg" target="_blank" rel="noopener"><img src="kakuninsho_AB.jpg" alt="株式会社maximum エンジェル税制事前確認書 優遇措置A（新産第1373号）・優遇措置B（新産第1374号）（兵庫県知事）" class="w-full h-auto"></a>
+                <p class="text-xs text-gray-500 mt-2 text-center">確認書（エンジェル税制事前確認書）　左：優遇措置A（新産第1373号）／右：優遇措置B（新産第1374号）<br>画像を押すと大きく表示します。</p>
             </div>
 
             <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-gold">
